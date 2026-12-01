@@ -11,6 +11,20 @@ Appendix
 Change Log
 ==========
 
+**1.2.3**
+(30th November 2026)
+
+Updated content for optional IHS tables and PostgreSQL connection.
+
+    * **Updated:** Database documentation to state that IHS-related tables (any table with 'ihs' in the name) are optional; if absent, the relevant tool fields are disabled
+    * **Updated:** PostgreSQL connection instructions to match the connection dialog (Host, Port, SSL Mode, Encoding, User Name, Password, Database, Search Path)
+    * **New:** Noted that PostgreSQL user credentials are encrypted
+
+**1.2.2**
+(23rd November 2026)
+
+No technical guide content changes. Version updated to remain in sync with HLU Tool and User Guide release 1.2.2.
+
 **1.2.1**
 (27th August 2026)
 

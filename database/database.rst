@@ -37,7 +37,10 @@ Tables in the database prefixed by ``incid`` are **data** tables and hence conta
 14. incid_mm_points
 
 .. note::
-	The HLU Tool now supports polyline and point GIS layers in addition to polygon layers. The **incid_mm_lines** and **incid_mm_points** tables store the GIS feature mappings for line and point geometry types respectively, with the same structure as the **incid_mm_polygons** table.
+    The IHS-related data tables (**incid_ihs_matrix**, **incid_ihs_formation**, **incid_ihs_management** and **incid_ihs_complex**) and the IHS-related lookup tables (any **lut_** table containing 'ihs' in its name, e.g. **lut_ihs_habitat**) are **optional**. If any table of these tables are absent from the database, the relevant IHS fields in the HLU Tool will be disabled.
+
+.. note::
+	The HLU Tool now supports line and point feature layers.
 
 User interface field mapping
 ----------------------------

@@ -80,9 +80,21 @@ To connect the HLU Tool to a PostgreSQL database:
 
 	1. Select **PostgreSQL** from the Connection Type drop-down and click :guilabel:`OK`.
 
-	2. Enter the server hostname or IP address, port (default ``5432``), database name, user name and password in the connection dialog.
+	2. Enter the connection details in the PostgreSQL connection dialog:
+
+		* **Host** - the server hostname or IP address.
+		* **Port** - the server port (default ``5432``).
+		* **SSL Mode** - select or enter the SSL mode required by the server.
+		* **Encoding** - select or enter the client encoding.
+		* **User Name** - the PostgreSQL user name.
+		* **Password** - the password for the user.
+		* **Database** - select or enter the HLU database name.
+		* **Search Path** - select or enter the schema (search path) containing the HLU tables.
 
 	3. Click :guilabel:`OK` to establish the connection.
+
+.. note::
+	The PostgreSQL user name and password are encrypted when saved in the application settings.
 
 
 Connecting to Oracle
